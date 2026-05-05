@@ -1,0 +1,18 @@
+@'
+* text=auto
+
+*.php text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.xml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.env.example text eol=lf
+*.gitignore text eol=lf
+*.blade.php text eol=lf
+
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+'@ | Set-Content .gitattributes -Encoding utf8
